@@ -1,0 +1,16 @@
+{
+  "source": "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/Views/MessengerThreadView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Сообщение…",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 44
+        }
+      }
+    ]
+  },
+  "version": 1
+}

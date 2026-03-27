@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Показываем АЗС рядом с вами на карте.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Нужна для видеозвонков (LiveKit).</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Нужен для звонков и видеозвонков.</string>
+</dict>
+</plist>

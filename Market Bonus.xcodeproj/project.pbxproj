@@ -1,0 +1,676 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F6E2B7E62F6FF46700980DB1 /* OnlineFuelingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7CC2F6FE71C00980DB1 /* OnlineFuelingApp.swift */; platformFilter = ios; };
+		F6E2B7E72F6FF4DE00980DB1 /* Station.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7D42F6FE76600980DB1 /* Station.swift */; platformFilter = ios; };
+		F6E2B7E82F6FF4E300980DB1 /* FuelType.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7D32F6FE76600980DB1 /* FuelType.swift */; platformFilter = ios; };
+		F6E2B7E92F6FF4E900980DB1 /* FuelingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7D22F6FE76600980DB1 /* FuelingSession.swift */; platformFilter = ios; };
+		F6E2B7EA2F6FF4EE00980DB1 /* PumpingRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7D82F6FE78100980DB1 /* PumpingRing.swift */; platformFilter = ios; };
+		F6E2B7EB2F6FF4F400980DB1 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7D72F6FE78100980DB1 /* PrimaryButton.swift */; platformFilter = ios; };
+		F6E2B7EC2F6FF4F900980DB1 /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7D62F6FE78100980DB1 /* GlassCard.swift */; platformFilter = ios; };
+		F6E2B7ED2F6FF4FE00980DB1 /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7DB2F6FE79600980DB1 /* Formatters.swift */; platformFilter = ios; };
+		F6E2B7EE2F6FF50300980DB1 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7DA2F6FE79600980DB1 /* AppTheme.swift */; platformFilter = ios; };
+		F6E2B7EF2F6FF50800980DB1 /* FuelingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7DD2F6FE7B300980DB1 /* FuelingViewModel.swift */; platformFilter = ios; };
+		F6E2B7F02F6FF50D00980DB1 /* StationPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7E42F6FE7DC00980DB1 /* StationPickerView.swift */; platformFilter = ios; };
+		F6E2B7F12F6FF51200980DB1 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7E32F6FE7DC00980DB1 /* RootView.swift */; platformFilter = ios; };
+		F6E2B7F22F6FF51700980DB1 /* PumpingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7E22F6FE7DC00980DB1 /* PumpingView.swift */; platformFilter = ios; };
+		F6E2B7F32F6FF51C00980DB1 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7E12F6FE7DC00980DB1 /* HomeView.swift */; platformFilter = ios; };
+		F6E2B7F42F6FF52000980DB1 /* DoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7E02F6FE7DC00980DB1 /* DoneView.swift */; platformFilter = ios; };
+		F6E2B7F52F6FF52600980DB1 /* ConfigureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7DF2F6FE7DC00980DB1 /* ConfigureView.swift */; platformFilter = ios; };
+		F6E2B7F92F70001800980DB1 /* AssistantClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7F62F70001800980DB1 /* AssistantClient.swift */; };
+		F6E2B7FA2F70001800980DB1 /* AssistantSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7F72F70001800980DB1 /* AssistantSettings.swift */; };
+		F6E2B7FC2F7002B200980DB1 /* AssistantChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7FB2F7002B200980DB1 /* AssistantChatView.swift */; };
+		F6E2B7FE2F7002CC00980DB1 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7FD2F7002CC00980DB1 /* MainTabView.swift */; };
+		F6E2B8002F701FF000980DB1 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B7FF2F701FF000980DB1 /* KeychainStore.swift */; };
+		F6E2B8022F7120F500980DB1 /* LiveKitVideoViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8012F7120F500980DB1 /* LiveKitVideoViews.swift */; };
+		F6E2B8042F71210100980DB1 /* MapAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8032F71210100980DB1 /* MapAPIService.swift */; };
+		F6E2B8062F71210C00980DB1 /* MobileCallsAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8052F71210C00980DB1 /* MobileCallsAPI.swift */; };
+		F6E2B8082F71211800980DB1 /* MobileChatAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8072F71211800980DB1 /* MobileChatAPI.swift */; };
+		F6E2B80A2F71212200980DB1 /* MobileHTTP.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8092F71212200980DB1 /* MobileHTTP.swift */; };
+		F6E2B80C2F71212C00980DB1 /* MobileProfileAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B80B2F71212C00980DB1 /* MobileProfileAPI.swift */; };
+		F6E2B80E2F71213D00980DB1 /* DoneView-1.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B80D2F71213D00980DB1 /* DoneView-1.swift */; };
+		F6E2B8102F71214900980DB1 /* HomeView-1.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B80F2F71214900980DB1 /* HomeView-1.swift */; };
+		F6E2B8122F71215600980DB1 /* Info.plist.example in Resources */ = {isa = PBXBuildFile; fileRef = F6E2B8112F71215600980DB1 /* Info.plist.example */; };
+		F6E2B8142F71216000980DB1 /* MainTabView-1.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8132F71216000980DB1 /* MainTabView-1.swift */; };
+		F6E2B8162F71216A00980DB1 /* MessengerThreadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8152F71216A00980DB1 /* MessengerThreadsView.swift */; };
+		F6E2B8182F71217900980DB1 /* MessengerThreadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8172F71217900980DB1 /* MessengerThreadView.swift */; };
+		F6E2B81A2F71218700980DB1 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8192F71218700980DB1 /* OnboardingView.swift */; };
+		F6E2B81C2F71219400980DB1 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B81B2F71219400980DB1 /* ProfileView.swift */; };
+		F6E2B81E2F71219E00980DB1 /* RootView-1.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B81D2F71219E00980DB1 /* RootView-1.swift */; };
+		F6E2B8202F7121D500980DB1 /* ServicesHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B81F2F7121D500980DB1 /* ServicesHubView.swift */; };
+		F6E2B8222F7121DF00980DB1 /* StationMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8212F7121DF00980DB1 /* StationMapView.swift */; };
+		F6E2B8242F7121E900980DB1 /* StationPickerView-1.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8232F7121E900980DB1 /* StationPickerView-1.swift */; };
+		F6E2B8262F7121F500980DB1 /* WalletHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8252F7121F500980DB1 /* WalletHubView.swift */; };
+		F6E2B8282F71221600980DB1 /* PillTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8272F71221600980DB1 /* PillTabBar.swift */; };
+		F6E2B82A2F71222000980DB1 /* CallsAPIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8292F71222000980DB1 /* CallsAPIModels.swift */; };
+		F6E2B82C2F71222B00980DB1 /* ChatAPIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B82B2F71222B00980DB1 /* ChatAPIModels.swift */; };
+		F6E2B82E2F71223300980DB1 /* FuelColumn.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B82D2F71223300980DB1 /* FuelColumn.swift */; };
+		F6E2B8302F71223C00980DB1 /* MapPOI.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B82F2F71223C00980DB1 /* MapPOI.swift */; };
+		F6E2B8322F71224A00980DB1 /* SessionGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8312F71224A00980DB1 /* SessionGate.swift */; };
+		F6E2B8352F71225000980DB1 /* WalletBonusCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8332F71225000980DB1 /* WalletBonusCard.swift */; };
+		F6E2B8362F71225000980DB1 /* MobileWalletAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8342F71225000980DB1 /* MobileWalletAPI.swift */; };
+		F6E2B8392F71226000980DB1 /* BoardDiceGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8372F71226000980DB1 /* BoardDiceGameView.swift */; };
+		F6E2B83A2F71226000980DB1 /* BoardDiceGameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8382F71226000980DB1 /* BoardDiceGameViewModel.swift */; };
+		F6E2B8472F71227000980DB1 /* GameRewardModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8432F71227000980DB1 /* GameRewardModels.swift */; };
+		F6E2B8482F71227000980DB1 /* MobileGameRewardAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8442F71227000980DB1 /* MobileGameRewardAPI.swift */; };
+		F6E2B8492F71227000980DB1 /* SceneKitDicePairView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8452F71227000980DB1 /* SceneKitDicePairView.swift */; };
+		F6E2B84A2F71227000980DB1 /* GamePartnerEffects.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8462F71227000980DB1 /* GamePartnerEffects.swift */; };
+		F6E2B84B2F71228000980DB1 /* CallCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B84C2F71228000980DB1 /* CallCoordinator.swift */; };
+		F6E2B84D2F71228000980DB1 /* CallOverlays.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B84E2F71228000980DB1 /* CallOverlays.swift */; };
+		F6E2B8512F71230000980DB1 /* FuelingAPIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8502F71230000980DB1 /* FuelingAPIModels.swift */; };
+		F6E2B8532F71231000980DB1 /* MobileFuelingAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8522F71231000980DB1 /* MobileFuelingAPI.swift */; };
+		F6E2B8552F71232000980DB1 /* FuelingStandStatusCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8542F71232000980DB1 /* FuelingStandStatusCard.swift */; };
+		F6E2B8602F7123A000980DB1 /* AppBackendConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B85F2F7123A000980DB1 /* AppBackendConfig.swift */; };
+		F6E2B8622F7123B000980DB1 /* AppBootstrap.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8612F7123B000980DB1 /* AppBootstrap.swift */; };
+		F6E2B8642F7123C000980DB1 /* BackendSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8632F7123C000980DB1 /* BackendSettingsView.swift */; };
+		F6E2B8A02F73000000980DB1 /* WalletAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8A32F73000000980DB1 /* WalletAsset.swift */; };
+		F6E2B8A12F73000100980DB1 /* WalletBonusInfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8A42F73000100980DB1 /* WalletBonusInfoView.swift */; };
+		F6E2B8A22F73000200980DB1 /* WalletOtherAssetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8A52F73000200980DB1 /* WalletOtherAssetsView.swift */; };
+		F6E2B8B02F73010000980DB1 /* BoardRouteConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8B12F73010000980DB1 /* BoardRouteConfig.swift */; };
+		F6E2B8C62F73021000980DB1 /* BoardRouteFromMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8C72F73021000980DB1 /* BoardRouteFromMap.swift */; };
+		F6E2B8D12F73022000980DB1 /* BonWalletInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8D32F73022000980DB1 /* BonWalletInfo.swift */; };
+		F6E2B8D22F73022000980DB1 /* MobileBonWalletAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E2B8D42F73022000980DB1 /* MobileBonWalletAPI.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F6E2B7B22F6841E600980DB1 /* Market Bonus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Market Bonus.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6E2B7CC2F6FE71C00980DB1 /* OnlineFuelingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineFuelingApp.swift; sourceTree = "<group>"; };
+		F6E2B7D22F6FE76600980DB1 /* FuelingSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuelingSession.swift; sourceTree = "<group>"; };
+		F6E2B7D32F6FE76600980DB1 /* FuelType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuelType.swift; sourceTree = "<group>"; };
+		F6E2B7D42F6FE76600980DB1 /* Station.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Station.swift; sourceTree = "<group>"; };
+		F6E2B7D62F6FE78100980DB1 /* GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCard.swift; sourceTree = "<group>"; };
+		F6E2B7D72F6FE78100980DB1 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+		F6E2B7D82F6FE78100980DB1 /* PumpingRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PumpingRing.swift; sourceTree = "<group>"; };
+		F6E2B7DA2F6FE79600980DB1 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		F6E2B7DB2F6FE79600980DB1 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		F6E2B7DD2F6FE7B300980DB1 /* FuelingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuelingViewModel.swift; sourceTree = "<group>"; };
+		F6E2B7DF2F6FE7DC00980DB1 /* ConfigureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigureView.swift; sourceTree = "<group>"; };
+		F6E2B7E02F6FE7DC00980DB1 /* DoneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoneView.swift; sourceTree = "<group>"; };
+		F6E2B7E12F6FE7DC00980DB1 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		F6E2B7E22F6FE7DC00980DB1 /* PumpingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PumpingView.swift; sourceTree = "<group>"; };
+		F6E2B7E32F6FE7DC00980DB1 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		F6E2B7E42F6FE7DC00980DB1 /* StationPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationPickerView.swift; sourceTree = "<group>"; };
+		F6E2B7F62F70001800980DB1 /* AssistantClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantClient.swift; sourceTree = "<group>"; };
+		F6E2B7F72F70001800980DB1 /* AssistantSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantSettings.swift; sourceTree = "<group>"; };
+		F6E2B7FB2F7002B200980DB1 /* AssistantChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantChatView.swift; sourceTree = "<group>"; };
+		F6E2B7FD2F7002CC00980DB1 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		F6E2B7FF2F701FF000980DB1 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		F6E2B8012F7120F500980DB1 /* LiveKitVideoViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveKitVideoViews.swift; sourceTree = "<group>"; };
+		F6E2B8032F71210100980DB1 /* MapAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapAPIService.swift; sourceTree = "<group>"; };
+		F6E2B8052F71210C00980DB1 /* MobileCallsAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileCallsAPI.swift; sourceTree = "<group>"; };
+		F6E2B8072F71211800980DB1 /* MobileChatAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileChatAPI.swift; sourceTree = "<group>"; };
+		F6E2B8092F71212200980DB1 /* MobileHTTP.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileHTTP.swift; sourceTree = "<group>"; };
+		F6E2B80B2F71212C00980DB1 /* MobileProfileAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileProfileAPI.swift; sourceTree = "<group>"; };
+		F6E2B80D2F71213D00980DB1 /* DoneView-1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DoneView-1.swift"; sourceTree = "<group>"; };
+		F6E2B80F2F71214900980DB1 /* HomeView-1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HomeView-1.swift"; sourceTree = "<group>"; };
+		F6E2B8112F71215600980DB1 /* Info.plist.example */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Info.plist.example; sourceTree = "<group>"; };
+		F6E2B8132F71216000980DB1 /* MainTabView-1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainTabView-1.swift"; sourceTree = "<group>"; };
+		F6E2B8152F71216A00980DB1 /* MessengerThreadsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessengerThreadsView.swift; sourceTree = "<group>"; };
+		F6E2B8172F71217900980DB1 /* MessengerThreadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessengerThreadView.swift; sourceTree = "<group>"; };
+		F6E2B8192F71218700980DB1 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		F6E2B81B2F71219400980DB1 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		F6E2B81D2F71219E00980DB1 /* RootView-1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RootView-1.swift"; sourceTree = "<group>"; };
+		F6E2B81F2F7121D500980DB1 /* ServicesHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServicesHubView.swift; sourceTree = "<group>"; };
+		F6E2B8212F7121DF00980DB1 /* StationMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationMapView.swift; sourceTree = "<group>"; };
+		F6E2B8232F7121E900980DB1 /* StationPickerView-1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StationPickerView-1.swift"; sourceTree = "<group>"; };
+		F6E2B8252F7121F500980DB1 /* WalletHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletHubView.swift; sourceTree = "<group>"; };
+		F6E2B8272F71221600980DB1 /* PillTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PillTabBar.swift; sourceTree = "<group>"; };
+		F6E2B8292F71222000980DB1 /* CallsAPIModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallsAPIModels.swift; sourceTree = "<group>"; };
+		F6E2B82B2F71222B00980DB1 /* ChatAPIModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatAPIModels.swift; sourceTree = "<group>"; };
+		F6E2B82D2F71223300980DB1 /* FuelColumn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuelColumn.swift; sourceTree = "<group>"; };
+		F6E2B82F2F71223C00980DB1 /* MapPOI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapPOI.swift; sourceTree = "<group>"; };
+		F6E2B8312F71224A00980DB1 /* SessionGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionGate.swift; sourceTree = "<group>"; };
+		F6E2B8332F71225000980DB1 /* WalletBonusCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletBonusCard.swift; sourceTree = "<group>"; };
+		F6E2B8342F71225000980DB1 /* MobileWalletAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileWalletAPI.swift; sourceTree = "<group>"; };
+		F6E2B8372F71226000980DB1 /* BoardDiceGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardDiceGameView.swift; sourceTree = "<group>"; };
+		F6E2B8382F71226000980DB1 /* BoardDiceGameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardDiceGameViewModel.swift; sourceTree = "<group>"; };
+		F6E2B8432F71227000980DB1 /* GameRewardModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRewardModels.swift; sourceTree = "<group>"; };
+		F6E2B8442F71227000980DB1 /* MobileGameRewardAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileGameRewardAPI.swift; sourceTree = "<group>"; };
+		F6E2B8452F71227000980DB1 /* SceneKitDicePairView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneKitDicePairView.swift; sourceTree = "<group>"; };
+		F6E2B8462F71227000980DB1 /* GamePartnerEffects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamePartnerEffects.swift; sourceTree = "<group>"; };
+		F6E2B84C2F71228000980DB1 /* CallCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallCoordinator.swift; sourceTree = "<group>"; };
+		F6E2B84E2F71228000980DB1 /* CallOverlays.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallOverlays.swift; sourceTree = "<group>"; };
+		F6E2B8502F71230000980DB1 /* FuelingAPIModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuelingAPIModels.swift; sourceTree = "<group>"; };
+		F6E2B8A32F73000000980DB1 /* WalletAsset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletAsset.swift; sourceTree = "<group>"; };
+		F6E2B8A42F73000100980DB1 /* WalletBonusInfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletBonusInfoView.swift; sourceTree = "<group>"; };
+		F6E2B8A52F73000200980DB1 /* WalletOtherAssetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletOtherAssetsView.swift; sourceTree = "<group>"; };
+		F6E2B8B12F73010000980DB1 /* BoardRouteConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardRouteConfig.swift; sourceTree = "<group>"; };
+		F6E2B8C72F73021000980DB1 /* BoardRouteFromMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardRouteFromMap.swift; sourceTree = "<group>"; };
+		F6E2B8D32F73022000980DB1 /* BonWalletInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonWalletInfo.swift; sourceTree = "<group>"; };
+		F6E2B8D42F73022000980DB1 /* MobileBonWalletAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileBonWalletAPI.swift; sourceTree = "<group>"; };
+		F6E2B8522F71231000980DB1 /* MobileFuelingAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileFuelingAPI.swift; sourceTree = "<group>"; };
+		F6E2B8542F71232000980DB1 /* FuelingStandStatusCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuelingStandStatusCard.swift; sourceTree = "<group>"; };
+		F6E2B85F2F7123A000980DB1 /* AppBackendConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBackendConfig.swift; sourceTree = "<group>"; };
+		F6E2B8612F7123B000980DB1 /* AppBootstrap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBootstrap.swift; sourceTree = "<group>"; };
+		F6E2B8632F7123C000980DB1 /* BackendSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackendSettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F6E2B7AF2F6841E600980DB1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F6E2B7A92F6841E600980DB1 = {
+			isa = PBXGroup;
+			children = (
+				F6E2B7F82F70001800980DB1 /* Services */,
+				F6E2B7E52F6FE7DC00980DB1 /* Views */,
+				F6E2B7DE2F6FE7B300980DB1 /* ViewModels */,
+				F6E2B7DC2F6FE79600980DB1 /* Theme */,
+				F6E2B7D92F6FE78100980DB1 /* Components */,
+				F6E2B7D52F6FE76600980DB1 /* Models */,
+				F6E2B7CD2F6FE71C00980DB1 /* App */,
+				F6E2B7B32F6841E600980DB1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F6E2B7B32F6841E600980DB1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F6E2B7B22F6841E600980DB1 /* Market Bonus.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F6E2B7CD2F6FE71C00980DB1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F6E2B8312F71224A00980DB1 /* SessionGate.swift */,
+				F6E2B7CC2F6FE71C00980DB1 /* OnlineFuelingApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		F6E2B7D52F6FE76600980DB1 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F6E2B8502F71230000980DB1 /* FuelingAPIModels.swift */,
+				F6E2B8D32F73022000980DB1 /* BonWalletInfo.swift */,
+				F6E2B8A32F73000000980DB1 /* WalletAsset.swift */,
+				F6E2B8B12F73010000980DB1 /* BoardRouteConfig.swift */,
+				F6E2B8C72F73021000980DB1 /* BoardRouteFromMap.swift */,
+				F6E2B8432F71227000980DB1 /* GameRewardModels.swift */,
+				F6E2B8292F71222000980DB1 /* CallsAPIModels.swift */,
+				F6E2B82B2F71222B00980DB1 /* ChatAPIModels.swift */,
+				F6E2B82D2F71223300980DB1 /* FuelColumn.swift */,
+				F6E2B82F2F71223C00980DB1 /* MapPOI.swift */,
+				F6E2B8332F71225000980DB1 /* WalletBonusCard.swift */,
+				F6E2B7D22F6FE76600980DB1 /* FuelingSession.swift */,
+				F6E2B7D32F6FE76600980DB1 /* FuelType.swift */,
+				F6E2B7D42F6FE76600980DB1 /* Station.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F6E2B7D92F6FE78100980DB1 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				F6E2B8542F71232000980DB1 /* FuelingStandStatusCard.swift */,
+				F6E2B8462F71227000980DB1 /* GamePartnerEffects.swift */,
+				F6E2B8452F71227000980DB1 /* SceneKitDicePairView.swift */,
+				F6E2B8272F71221600980DB1 /* PillTabBar.swift */,
+				F6E2B7D62F6FE78100980DB1 /* GlassCard.swift */,
+				F6E2B7D72F6FE78100980DB1 /* PrimaryButton.swift */,
+				F6E2B7D82F6FE78100980DB1 /* PumpingRing.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		F6E2B7DC2F6FE79600980DB1 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				F6E2B7DA2F6FE79600980DB1 /* AppTheme.swift */,
+				F6E2B7DB2F6FE79600980DB1 /* Formatters.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		F6E2B7DE2F6FE7B300980DB1 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				F6E2B84C2F71228000980DB1 /* CallCoordinator.swift */,
+				F6E2B8382F71226000980DB1 /* BoardDiceGameViewModel.swift */,
+				F6E2B7DD2F6FE7B300980DB1 /* FuelingViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F6E2B7E52F6FE7DC00980DB1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F6E2B80D2F71213D00980DB1 /* DoneView-1.swift */,
+				F6E2B80F2F71214900980DB1 /* HomeView-1.swift */,
+				F6E2B8112F71215600980DB1 /* Info.plist.example */,
+				F6E2B8132F71216000980DB1 /* MainTabView-1.swift */,
+				F6E2B84E2F71228000980DB1 /* CallOverlays.swift */,
+				F6E2B8152F71216A00980DB1 /* MessengerThreadsView.swift */,
+				F6E2B8172F71217900980DB1 /* MessengerThreadView.swift */,
+				F6E2B8192F71218700980DB1 /* OnboardingView.swift */,
+				F6E2B8632F7123C000980DB1 /* BackendSettingsView.swift */,
+				F6E2B81B2F71219400980DB1 /* ProfileView.swift */,
+				F6E2B81D2F71219E00980DB1 /* RootView-1.swift */,
+				F6E2B81F2F7121D500980DB1 /* ServicesHubView.swift */,
+				F6E2B8212F7121DF00980DB1 /* StationMapView.swift */,
+				F6E2B8232F7121E900980DB1 /* StationPickerView-1.swift */,
+				F6E2B8252F7121F500980DB1 /* WalletHubView.swift */,
+				F6E2B8A42F73000100980DB1 /* WalletBonusInfoView.swift */,
+				F6E2B8A52F73000200980DB1 /* WalletOtherAssetsView.swift */,
+				F6E2B8372F71226000980DB1 /* BoardDiceGameView.swift */,
+				F6E2B7DF2F6FE7DC00980DB1 /* ConfigureView.swift */,
+				F6E2B7E02F6FE7DC00980DB1 /* DoneView.swift */,
+				F6E2B7E12F6FE7DC00980DB1 /* HomeView.swift */,
+				F6E2B7E22F6FE7DC00980DB1 /* PumpingView.swift */,
+				F6E2B7E32F6FE7DC00980DB1 /* RootView.swift */,
+				F6E2B7E42F6FE7DC00980DB1 /* StationPickerView.swift */,
+				F6E2B7FB2F7002B200980DB1 /* AssistantChatView.swift */,
+				F6E2B7FD2F7002CC00980DB1 /* MainTabView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F6E2B7F82F70001800980DB1 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F6E2B8522F71231000980DB1 /* MobileFuelingAPI.swift */,
+				F6E2B7FF2F701FF000980DB1 /* KeychainStore.swift */,
+				F6E2B8012F7120F500980DB1 /* LiveKitVideoViews.swift */,
+				F6E2B8D42F73022000980DB1 /* MobileBonWalletAPI.swift */,
+				F6E2B8032F71210100980DB1 /* MapAPIService.swift */,
+				F6E2B8052F71210C00980DB1 /* MobileCallsAPI.swift */,
+				F6E2B8072F71211800980DB1 /* MobileChatAPI.swift */,
+				F6E2B8092F71212200980DB1 /* MobileHTTP.swift */,
+				F6E2B8442F71227000980DB1 /* MobileGameRewardAPI.swift */,
+				F6E2B80B2F71212C00980DB1 /* MobileProfileAPI.swift */,
+				F6E2B8342F71225000980DB1 /* MobileWalletAPI.swift */,
+				F6E2B7F62F70001800980DB1 /* AssistantClient.swift */,
+				F6E2B7F72F70001800980DB1 /* AssistantSettings.swift */,
+				F6E2B85F2F7123A000980DB1 /* AppBackendConfig.swift */,
+				F6E2B8612F7123B000980DB1 /* AppBootstrap.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F6E2B7B12F6841E600980DB1 /* Market Bonus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6E2B7BD2F6841E700980DB1 /* Build configuration list for PBXNativeTarget "Market Bonus" */;
+			buildPhases = (
+				F6E2B7AE2F6841E600980DB1 /* Sources */,
+				F6E2B7AF2F6841E600980DB1 /* Frameworks */,
+				F6E2B7B02F6841E600980DB1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Market Bonus";
+			packageProductDependencies = (
+			);
+			productName = "Market Bonus";
+			productReference = F6E2B7B22F6841E600980DB1 /* Market Bonus.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F6E2B7AA2F6841E600980DB1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					F6E2B7B12F6841E600980DB1 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = F6E2B7AD2F6841E600980DB1 /* Build configuration list for PBXProject "Market Bonus" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F6E2B7A92F6841E600980DB1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F6E2B7B32F6841E600980DB1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F6E2B7B12F6841E600980DB1 /* Market Bonus */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F6E2B7B02F6841E600980DB1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6E2B8122F71215600980DB1 /* Info.plist.example in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F6E2B7AE2F6841E600980DB1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6E2B8042F71210100980DB1 /* MapAPIService.swift in Sources */,
+				F6E2B80A2F71212200980DB1 /* MobileHTTP.swift in Sources */,
+				F6E2B8202F7121D500980DB1 /* ServicesHubView.swift in Sources */,
+				F6E2B7EB2F6FF4F400980DB1 /* PrimaryButton.swift in Sources */,
+				F6E2B7F32F6FF51C00980DB1 /* HomeView.swift in Sources */,
+				F6E2B8102F71214900980DB1 /* HomeView-1.swift in Sources */,
+				F6E2B82C2F71222B00980DB1 /* ChatAPIModels.swift in Sources */,
+				F6E2B7E72F6FF4DE00980DB1 /* Station.swift in Sources */,
+				F6E2B7ED2F6FF4FE00980DB1 /* Formatters.swift in Sources */,
+				F6E2B7FC2F7002B200980DB1 /* AssistantChatView.swift in Sources */,
+				F6E2B8602F7123A000980DB1 /* AppBackendConfig.swift in Sources */,
+				F6E2B8622F7123B000980DB1 /* AppBootstrap.swift in Sources */,
+				F6E2B8642F7123C000980DB1 /* BackendSettingsView.swift in Sources */,
+				F6E2B7EE2F6FF50300980DB1 /* AppTheme.swift in Sources */,
+				F6E2B7E92F6FF4E900980DB1 /* FuelingSession.swift in Sources */,
+				F6E2B8062F71210C00980DB1 /* MobileCallsAPI.swift in Sources */,
+				F6E2B8322F71224A00980DB1 /* SessionGate.swift in Sources */,
+				F6E2B7F92F70001800980DB1 /* AssistantClient.swift in Sources */,
+				F6E2B82A2F71222000980DB1 /* CallsAPIModels.swift in Sources */,
+				F6E2B81E2F71219E00980DB1 /* RootView-1.swift in Sources */,
+				F6E2B8B02F73010000980DB1 /* BoardRouteConfig.swift in Sources */,
+				F6E2B8C62F73021000980DB1 /* BoardRouteFromMap.swift in Sources */,
+				F6E2B8D12F73022000980DB1 /* BonWalletInfo.swift in Sources */,
+				F6E2B8D22F73022000980DB1 /* MobileBonWalletAPI.swift in Sources */,
+				F6E2B8A02F73000000980DB1 /* WalletAsset.swift in Sources */,
+				F6E2B8A12F73000100980DB1 /* WalletBonusInfoView.swift in Sources */,
+				F6E2B8A22F73000200980DB1 /* WalletOtherAssetsView.swift in Sources */,
+				F6E2B8262F7121F500980DB1 /* WalletHubView.swift in Sources */,
+				F6E2B7FA2F70001800980DB1 /* AssistantSettings.swift in Sources */,
+				F6E2B8512F71230000980DB1 /* FuelingAPIModels.swift in Sources */,
+				F6E2B8552F71232000980DB1 /* FuelingStandStatusCard.swift in Sources */,
+				F6E2B8532F71231000980DB1 /* MobileFuelingAPI.swift in Sources */,
+				F6E2B7EF2F6FF50800980DB1 /* FuelingViewModel.swift in Sources */,
+				F6E2B7E62F6FF46700980DB1 /* OnlineFuelingApp.swift in Sources */,
+				F6E2B80C2F71212C00980DB1 /* MobileProfileAPI.swift in Sources */,
+				F6E2B8182F71217900980DB1 /* MessengerThreadView.swift in Sources */,
+				F6E2B8242F7121E900980DB1 /* StationPickerView-1.swift in Sources */,
+				F6E2B7F42F6FF52000980DB1 /* DoneView.swift in Sources */,
+				F6E2B8302F71223C00980DB1 /* MapPOI.swift in Sources */,
+				F6E2B7F22F6FF51700980DB1 /* PumpingView.swift in Sources */,
+				F6E2B8282F71221600980DB1 /* PillTabBar.swift in Sources */,
+				F6E2B8082F71211800980DB1 /* MobileChatAPI.swift in Sources */,
+				F6E2B81A2F71218700980DB1 /* OnboardingView.swift in Sources */,
+				F6E2B80E2F71213D00980DB1 /* DoneView-1.swift in Sources */,
+				F6E2B8022F7120F500980DB1 /* LiveKitVideoViews.swift in Sources */,
+				F6E2B7EC2F6FF4F900980DB1 /* GlassCard.swift in Sources */,
+				F6E2B7F52F6FF52600980DB1 /* ConfigureView.swift in Sources */,
+				F6E2B8222F7121DF00980DB1 /* StationMapView.swift in Sources */,
+				F6E2B82E2F71223300980DB1 /* FuelColumn.swift in Sources */,
+				F6E2B81C2F71219400980DB1 /* ProfileView.swift in Sources */,
+				F6E2B7F12F6FF51200980DB1 /* RootView.swift in Sources */,
+				F6E2B7EA2F6FF4EE00980DB1 /* PumpingRing.swift in Sources */,
+				F6E2B7F02F6FF50D00980DB1 /* StationPickerView.swift in Sources */,
+				F6E2B8002F701FF000980DB1 /* KeychainStore.swift in Sources */,
+				F6E2B7E82F6FF4E300980DB1 /* FuelType.swift in Sources */,
+				F6E2B8162F71216A00980DB1 /* MessengerThreadsView.swift in Sources */,
+				F6E2B7FE2F7002CC00980DB1 /* MainTabView.swift in Sources */,
+				F6E2B8352F71225000980DB1 /* WalletBonusCard.swift in Sources */,
+				F6E2B8362F71225000980DB1 /* MobileWalletAPI.swift in Sources */,
+				F6E2B8392F71226000980DB1 /* BoardDiceGameView.swift in Sources */,
+				F6E2B83A2F71226000980DB1 /* BoardDiceGameViewModel.swift in Sources */,
+				F6E2B8472F71227000980DB1 /* GameRewardModels.swift in Sources */,
+				F6E2B8482F71227000980DB1 /* MobileGameRewardAPI.swift in Sources */,
+				F6E2B8492F71227000980DB1 /* SceneKitDicePairView.swift in Sources */,
+				F6E2B84A2F71227000980DB1 /* GamePartnerEffects.swift in Sources */,
+				F6E2B84B2F71228000980DB1 /* CallCoordinator.swift in Sources */,
+				F6E2B84D2F71228000980DB1 /* CallOverlays.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F6E2B7BB2F6841E700980DB1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F6E2B7BC2F6841E700980DB1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		F6E2B7BE2F6841E700980DB1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_APIBaseURL = "http://127.0.0.1:8080";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Oem-tech.Market-Bonus";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = Zaur;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		F6E2B7BF2F6841E700980DB1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_APIBaseURL = "https://api.example.com";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Oem-tech.Market-Bonus";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = Zaur;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F6E2B7AD2F6841E600980DB1 /* Build configuration list for PBXProject "Market Bonus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6E2B7BB2F6841E700980DB1 /* Debug */,
+				F6E2B7BC2F6841E700980DB1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F6E2B7BD2F6841E700980DB1 /* Build configuration list for PBXNativeTarget "Market Bonus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6E2B7BE2F6841E700980DB1 /* Debug */,
+				F6E2B7BF2F6841E700980DB1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F6E2B7AA2F6841E600980DB1 /* Project object */;
+}

@@ -1,0 +1,72 @@
+{
+  "source": "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/Views/OnboardingView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Онлайн заправка",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 19
+        }
+      },
+      {
+        "comment": "",
+        "key": "Чат, звонки и карта АЗС",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "Подключитесь к серверу — мы зарегистрируем устройство и сохраним токен в Keychain.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 25
+        }
+      },
+      {
+        "comment": "",
+        "key": "Адрес бэкенда",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 34
+        }
+      },
+      {
+        "comment": "",
+        "key": "http://192.168.1.2:8080",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "На iPhone укажите IP Mac в Wi‑Fi, не localhost.",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 64
+        }
+      },
+      {
+        "comment": "",
+        "key": "Для звонков и видео на сервере нужен LiveKit.",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Карта АЗС: публичный API /map/bbox.",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 66
+        }
+      }
+    ]
+  },
+  "version": 1
+}

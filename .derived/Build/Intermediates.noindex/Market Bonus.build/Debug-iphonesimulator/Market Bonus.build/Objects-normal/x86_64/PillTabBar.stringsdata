@@ -1,0 +1,24 @@
+{
+  "source": "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/Components/PillTabBar.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "99+",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 57
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 57
+        }
+      }
+    ]
+  },
+  "version": 1
+}

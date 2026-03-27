@@ -1,0 +1,24 @@
+{
+  "source": "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/Views/PumpingView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Идёт заправка",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 13
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld%% · %@ л · %@",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 16
+        }
+      }
+    ]
+  },
+  "version": 1
+}

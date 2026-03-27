@@ -1,0 +1,16 @@
+{
+  "source": "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/Views/ServicesHubView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Сервисы",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 48
+        }
+      }
+    ]
+  },
+  "version": 1
+}

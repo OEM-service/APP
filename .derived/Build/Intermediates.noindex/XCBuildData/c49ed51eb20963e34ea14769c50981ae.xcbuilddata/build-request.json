@@ -1,0 +1,64 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "05d57c1d2744249f9ad8e6f75df539bbbeaf922ea4338e0665d624df44eb3bbd"
+    }
+  ],
+  "containerPath" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/Market Bonus.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "undefined_arch",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : true,
+      "platform" : "iphonesimulator",
+      "sdk" : "iphonesimulator26.2",
+      "sdkVariant" : "iphonesimulator",
+      "supportedArchitectures" : [
+        "i386",
+        "x86_64"
+      ],
+      "targetArchitecture" : "undefined_arch"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Products",
+      "derivedDataPath" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived",
+      "indexDataStoreFolderPath" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "CODE_SIGN_IDENTITY" : "",
+          "CODE_SIGNING_ALLOWED" : "NO"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

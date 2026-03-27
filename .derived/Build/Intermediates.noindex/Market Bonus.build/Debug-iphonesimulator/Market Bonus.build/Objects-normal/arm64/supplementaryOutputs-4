@@ -1,0 +1,37 @@
+{
+  "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/App/OnlineFuelingApp.swift" : {
+    "const-values" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/OnlineFuelingApp.swiftconstvalues",
+    "dependencies" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/OnlineFuelingApp.d",
+    "diagnostics" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/OnlineFuelingApp.dia",
+    "object" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/OnlineFuelingApp.o",
+    "swift-dependencies" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/OnlineFuelingApp.swiftdeps"
+  },
+  "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/Services/AssistantSettings.swift" : {
+    "const-values" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/AssistantSettings.swiftconstvalues",
+    "dependencies" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/AssistantSettings.d",
+    "diagnostics" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/AssistantSettings.dia",
+    "object" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/AssistantSettings.o",
+    "swift-dependencies" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/AssistantSettings.swiftdeps"
+  },
+  "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/Services/MobileProfileAPI.swift" : {
+    "const-values" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/MobileProfileAPI.swiftconstvalues",
+    "dependencies" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/MobileProfileAPI.d",
+    "diagnostics" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/MobileProfileAPI.dia",
+    "object" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/MobileProfileAPI.o",
+    "swift-dependencies" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/MobileProfileAPI.swiftdeps"
+  },
+  "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/ViewModels/FuelingViewModel.swift" : {
+    "const-values" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/FuelingViewModel.swiftconstvalues",
+    "dependencies" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/FuelingViewModel.d",
+    "diagnostics" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/FuelingViewModel.dia",
+    "object" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/FuelingViewModel.o",
+    "swift-dependencies" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/FuelingViewModel.swiftdeps"
+  },
+  "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/Views/MessengerThreadView.swift" : {
+    "const-values" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/MessengerThreadView.swiftconstvalues",
+    "dependencies" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/MessengerThreadView.d",
+    "diagnostics" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/MessengerThreadView.dia",
+    "object" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/MessengerThreadView.o",
+    "swift-dependencies" : "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/.derived/Build/Intermediates.noindex/Market Bonus.build/Debug-iphonesimulator/Market Bonus.build/Objects-normal/arm64/MessengerThreadView.swiftdeps"
+  }
+}

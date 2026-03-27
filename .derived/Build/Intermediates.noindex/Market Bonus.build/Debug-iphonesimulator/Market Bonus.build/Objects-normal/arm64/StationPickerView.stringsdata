@@ -1,0 +1,32 @@
+{
+  "source": "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/Views/StationPickerView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Выберите станцию — покажем цены и дальнейшие шаги.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "АЗС рядом",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 17
+        }
+      },
+      {
+        "comment": "",
+        "key": "круглосуточно",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 74
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,64 @@
+{
+  "source": "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/Views/BoardDiceGameView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Путь",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 58
+        }
+      },
+      {
+        "comment": "",
+        "key": "ИИ-агент",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 32
+        }
+      },
+      {
+        "comment": "",
+        "key": "Заново",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 62
+        }
+      },
+      {
+        "comment": "",
+        "key": "Баллы на сервере: ГПН %lld · Магнолия %lld",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 287
+        }
+      },
+      {
+        "comment": "",
+        "key": "Трясите iPhone…",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 272
+        }
+      },
+      {
+        "comment": "",
+        "key": "Потрясите iPhone, чтобы бросить кубики (3D)",
+        "location": {
+          "startingColumn": 72,
+          "startingLine": 272
+        }
+      },
+      {
+        "comment": "",
+        "key": "Тряхнуть (симулятор)",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 264
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,80 @@
+{
+  "source": "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/Views/CallOverlays.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Отклонить",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ответить",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "Входящий звонок",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 15
+        }
+      },
+      {
+        "comment": "",
+        "key": "Видео",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 17
+        }
+      },
+      {
+        "comment": "",
+        "key": "Аудио",
+        "location": {
+          "startingColumn": 65,
+          "startingLine": 17
+        }
+      },
+      {
+        "comment": "",
+        "key": "Вызов",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 57
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ожидаем поток собеседника…",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 77
+        }
+      },
+      {
+        "comment": "",
+        "key": "Вы",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Завершить",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 99
+        }
+      }
+    ]
+  },
+  "version": 1
+}

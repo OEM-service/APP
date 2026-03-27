@@ -1,0 +1,24 @@
+{
+  "source": "/Users/johnsmith/Documents/ИИ Агент/OnlineFueling-iOS/Services/LiveKitVideoViews.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Нет видео потока",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 31
+        }
+      },
+      {
+        "comment": "",
+        "key": "LiveKit не подключен",
+        "location": {
+          "startingColumn": 68,
+          "startingLine": 31
+        }
+      }
+    ]
+  },
+  "version": 1
+}
